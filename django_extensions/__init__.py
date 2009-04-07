@@ -1,5 +1,8 @@
 
-VERSION = (0, 4, 'pre')
+import utils.http_session
+import utils.transport
+import utils.session
+VERSION = (0, 4)
 
 # Dynamically calculate the version based on VERSION tuple
 if len(VERSION)>2 and VERSION[2] is not None:
