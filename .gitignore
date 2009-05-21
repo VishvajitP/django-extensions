@@ -5,3 +5,5 @@ dist
 docs/_build
 docs/_static
 
+config.bat
+node_modules
